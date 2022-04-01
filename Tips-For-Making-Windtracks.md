@@ -28,7 +28,7 @@ You may want to enable the 'Global Media Keys' setting at the bottom of the Keys
 
 Enable 'Process priority above normal' and 'Show Seek Time' in MPC settings. Also, 'Fast seek (on keyframe)'.
 
-## Do's and Don'ts
+## Dos and Don'ts
 
 Now that you are setup and have some understanding of settings and usage it's time to create a Windtrack. Here's a few tips I'm still learning to apply. Of course they are debatable and part of each individuals interpretation. These are my preferences but not rules although I consider some a standard.
 
