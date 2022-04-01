@@ -1,0 +1,1 @@
+[Click Here](https://github.com/nicko88/WindTrackCreator/wiki/Tips-For-Making-Windtracks) to see a great guide on how to write good Windtracks, by [brazen1](https://www.avsforum.com/members/brazen1.7947094/).
