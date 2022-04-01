@@ -1,5 +1,3 @@
-# TIPS FOR MAKING WINDTRACKS
-
 ## General setup
 
 Open WindTrackCreator (WTC) on one half of your display. Open an MPC-HC/BE player on the other half. You will be reviewing codes entered in real time using WTC and frame advancing/rewinding/skipping using MPC. Although WTC provides fan speed selections, a better alternative is using your keyboard numbers 0,5,1,4, and 7. Muscle memory will kick-in for adding commands quickly and easily.
